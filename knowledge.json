@@ -1,0 +1,22 @@
+[
+  {
+    "id": "lec1",
+    "title": "Introduction to Algorithms | مقدمة في الخوارزميات",
+    "content": "An algorithm (خوارزمية) is a step-by-step procedure to solve a problem. A الخوارزمية هي مجموعة خطوات لحل مشكلة. Time complexity and space complexity measure performance. قياس الأداء يتم باستخدام تعقيد الزمن والذاكرة. Big-O notation expresses how the algorithm scales."
+  },
+  {
+    "id": "lec2",
+    "title": "Sorting Algorithms | خوارزميات الفرز",
+    "content": "Sorting algorithms (خوارزميات الترتيب) include Bubble Sort, Merge Sort, and Quick Sort. Merge Sort is O(n log n). Quick Sort is O(n log n) average but O(n^2) worst case."
+  },
+  {
+    "id": "lec3",
+    "title": "Operating Systems - Processes | نظم التشغيل - العمليات",
+    "content": "A process (عملية) is an executing program. العملية هي برنامج قيد التنفيذ. Concepts include process states, scheduling algorithms like round-robin, and context switching."
+  },
+  {
+    "id": "faq1",
+    "title": "Citing References | كيفية كتابة المراجع",
+    "content": "Use styles like APA or IEEE. يمكن استخدام أنماط مثل APA أو IEEE. Include author, year, title, and source."
+  }
+]
