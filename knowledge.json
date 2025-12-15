@@ -1,22 +1,75 @@
 [
   {
     "id": "lec1",
-    "title": "Introduction to Algorithms | مقدمة في الخوارزميات",
-    "content": "An algorithm (خوارزمية) is a step-by-step procedure to solve a problem. A الخوارزمية هي مجموعة خطوات لحل مشكلة. Time complexity and space complexity measure performance. قياس الأداء يتم باستخدام تعقيد الزمن والذاكرة. Big-O notation expresses how the algorithm scales."
+    "title": "Algorithms | الخوارزميات",
+    "content": "An algorithm is a step-by-step procedure to solve a problem. Algorithms are used in programming and computer science. They have time complexity and space complexity. Big-O notation is used to measure algorithm efficiency. Examples include sorting and searching algorithms. الخوارزمية هي مجموعة خطوات منظمة لحل مشكلة. تستخدم في البرمجة وعلوم الحاسب. من خصائصها تعقيد الزمن وتعقيد الذاكرة ويتم قياس الأداء باستخدام Big O."
   },
   {
     "id": "lec2",
     "title": "Sorting Algorithms | خوارزميات الفرز",
-    "content": "Sorting algorithms (خوارزميات الترتيب) include Bubble Sort, Merge Sort, and Quick Sort. Merge Sort is O(n log n). Quick Sort is O(n log n) average but O(n^2) worst case."
+    "content": "Sorting algorithms arrange data in a specific order. Examples include Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, and Quick Sort. Merge Sort has O(n log n) complexity. Quick Sort has O(n log n) average complexity and O(n^2) worst case. خوارزميات الفرز تستخدم لترتيب البيانات مثل الأرقام أو النصوص."
   },
   {
     "id": "lec3",
-    "title": "Operating Systems - Processes | نظم التشغيل - العمليات",
-    "content": "A process (عملية) is an executing program. العملية هي برنامج قيد التنفيذ. Concepts include process states, scheduling algorithms like round-robin, and context switching."
+    "title": "Searching Algorithms | خوارزميات البحث",
+    "content": "Searching algorithms are used to find an element in a data structure. Linear Search checks elements one by one and has O(n) complexity. Binary Search works on sorted data and has O(log n) complexity. خوارزميات البحث تستخدم لإيجاد عنصر معين داخل البيانات."
+  },
+  {
+    "id": "lec4",
+    "title": "Operating Systems | نظم التشغيل",
+    "content": "An operating system manages computer hardware and software resources. It handles processes, memory, files, and input/output devices. Examples include Windows, Linux, and macOS. نظام التشغيل مسؤول عن إدارة موارد الحاسب وتشغيل البرامج."
+  },
+  {
+  "id": "lec5",
+  "title": "Process | العملية",
+  "content": "A process is a program in execution. Each process has its own memory space, resources, and address space. Processes are isolated from each other. Examples include running a browser or text editor. العملية هي برنامج قيد التنفيذ داخل نظام التشغيل. لكل عملية ذاكرة مستقلة ولا تشاركها مع عمليات أخرى."
+},
+
+  {
+  "id": "lec6",
+  "title": "Thread | الخيط",
+  "content": "A thread is a lightweight unit inside a process. Threads share the same memory of the process. Multiple threads can exist in one process. Threads are used to improve performance. الخيط هو جزء صغير داخل العملية ويشارك الذاكرة معها."
+},
+
+  {
+    "id": "lec7",
+    "title": "CPU Scheduling | جدولة المعالج",
+    "content": "CPU scheduling decides which process gets the CPU. Algorithms include FCFS, SJF, Priority Scheduling, and Round Robin. جدولة المعالج تهدف إلى تحسين الأداء وتقليل وقت الانتظار."
+  },
+  {
+    "id": "lec8",
+    "title": "Deadlock | الاختناق",
+    "content": "Deadlock occurs when processes wait indefinitely for resources. Conditions include mutual exclusion, hold and wait, no preemption, and circular wait. يحدث الاختناق عندما تنتظر العمليات الموارد إلى ما لا نهاية."
+  },
+  {
+    "id": "lec9",
+    "title": "Big Data | البيانات الضخمة",
+    "content": "Big Data refers to large and complex datasets. Characteristics include Volume, Velocity, Variety, Veracity, and Value. البيانات الضخمة تحتاج أدوات خاصة للتحليل والمعالجة."
+  },
+  {
+    "id": "lec10",
+    "title": "Machine Learning | تعلم الآلة",
+    "content": "Machine Learning enables systems to learn from data. Types include supervised, unsupervised, and reinforcement learning. تعلم الآلة يستخدم في التنبؤ والتصنيف."
+  },
+  {
+    "id": "lec11",
+    "title": "Artificial Intelligence | الذكاء الاصطناعي",
+    "content": "Artificial Intelligence simulates human intelligence. Applications include chatbots, image recognition, and recommendation systems. الذكاء الاصطناعي يستخدم لحل مشكلات معقدة."
+  },
+  {
+    "id": "lec12",
+    "title": "Natural Language Processing | معالجة اللغة الطبيعية",
+    "content": "NLP enables computers to understand human language. Tasks include tokenization, stemming, sentiment analysis, and machine translation. معالجة اللغة الطبيعية تستخدم في الشات بوت والترجمة."
+  },
+  {
+    "id": "lec13",
+    "title": "Parallel Computing | الحوسبة المتوازية",
+    "content": "Parallel computing executes multiple tasks simultaneously to improve performance. It is used in high-performance computing. الحوسبة المتوازية تقلل زمن التنفيذ."
   },
   {
     "id": "faq1",
-    "title": "Citing References | كيفية كتابة المراجع",
-    "content": "Use styles like APA or IEEE. يمكن استخدام أنماط مثل APA أو IEEE. Include author, year, title, and source."
+    "title": "References | كتابة المراجع",
+    "content": "References are used to cite sources. Common styles include APA and IEEE. Include author, year, title, and source. المراجع مهمة في الأبحاث الأكاديمية."
   }
 ]
+
